@@ -1,0 +1,23 @@
+# Build artifacts
+/build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE / system files
+.DS_Store
+.vscode/
+.idea/
+
+# Binaries
+*.out
+*.o
+*.exe
+*.a
+*.so
+*.dylib
+
+# Test binaries
+runTests
+main
